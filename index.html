@@ -148,7 +148,7 @@
             <a href="#sobre" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-espresso-800 hover:bg-linen-200/50">Essência</a>
             <a href="#colecoes" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-espresso-800 hover:bg-linen-200/50">Especialidades</a>
             <a href="#portfolio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-espresso-800 hover:bg-linen-200/50">Álbuns & Projetos</a>
-            <a href="#contato" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-espresso-800 hover:bg-linen-200/50">Localização e Horários</a>
+            <a href="#contato" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-espresso-800 hover:bg-linen-200/50">Contato e Horários</a>
             <div class="pt-2">
                 <a href="https://wa.me/5511992587976?text=Ol%C3%A1%20Tassy!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer"
                    class="w-full flex items-center justify-center gap-2 bg-espresso-900 text-linen-50 font-medium px-5 py-3 rounded-xl shadow">
@@ -189,7 +189,11 @@
                         </a>
                         <a href="https://www.instagram.com/decorecomtassy/" target="_blank" rel="noopener noreferrer"
                            class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-white hover:bg-linen-100 text-espresso-800 border border-rosetaupe-300 font-medium transition-all flex items-center justify-center gap-2">
-                            <i data-lucide="instagram" class="w-4 h-4 text-goldleaf-600"></i>
+                            <svg class="w-4 h-4 text-goldleaf-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
                             <span>@decorecomtassy</span>
                         </a>
                     </div>
@@ -526,83 +530,75 @@
 
     <!-- Localização, Horários e Contato (Com a textura madeira escura e acentos dourados da logo) -->
     <section id="contato" class="py-16 sm:py-24 bg-white border-t border-linen-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="wood-banner rounded-[2.5rem] overflow-hidden shadow-2xl border border-goldleaf-500/25 grid grid-cols-1 lg:grid-cols-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="wood-banner rounded-[2.5rem] overflow-hidden shadow-2xl border border-goldleaf-500/25">
                 <!-- Informações de Contato -->
-                <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 text-linen-100 flex flex-col justify-between space-y-8">
+                <div class="p-6 sm:p-10 text-linen-100 flex flex-col justify-between space-y-8">
                     <div>
-                        <span class="text-xs font-bold uppercase tracking-[0.24em] text-goldleaf-400">Visite nosso espaço</span>
+                        <span class="text-xs font-bold uppercase tracking-[0.24em] text-goldleaf-400">Fale conosco</span>
                         <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-[0.12em] text-white mt-2">DECORE COM TASSY</h2>
                         <p class="text-rosetaupe-200 text-xs uppercase tracking-[0.22em] mt-1.5">
                             Madeira • Cerâmica • Paisagismo
                         </p>
                     </div>
 
-                    <div class="space-y-5 text-sm">
-                        <!-- Endereço -->
-                        <div class="flex items-start gap-4">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 text-sm">
+                        <!-- E-mail -->
+                        <div class="flex items-start gap-3.5">
                             <div class="w-10 h-10 rounded-xl bg-white/10 text-goldleaf-400 flex items-center justify-center shrink-0 mt-0.5 border border-goldleaf-400/20">
-                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                <i data-lucide="mail" class="w-5 h-5"></i>
                             </div>
-                            <div>
-                                <p class="font-semibold text-white">Endereço</p>
-                                <p class="text-linen-200/90 mt-0.5">R. Sidnei Antônio de Souza, 13<br>Ibiúna - SP, CEP 18150-000</p>
-                                <button onclick="copyAddress()" class="mt-2 inline-flex items-center gap-1.5 text-xs text-goldleaf-400 hover:text-goldleaf-300 font-medium">
+                            <div class="min-w-0">
+                                <p class="font-semibold text-white">E-mail</p>
+                                <a href="mailto:decorecomtassy@gmail.com" class="text-linen-200/90 hover:text-white mt-0.5 block whitespace-nowrap">decorecomtassy@gmail.com</a>
+                                <button onclick="copyEmail()" class="mt-2 inline-flex items-center gap-1.5 text-xs text-goldleaf-400 hover:text-goldleaf-300 font-medium">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                                    <span id="copy-feedback">Copiar endereço</span>
+                                    <span id="copy-feedback">Copiar e-mail</span>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Horário -->
-                        <div class="flex items-start gap-4">
+                        <div class="flex items-start gap-3.5">
                             <div class="w-10 h-10 rounded-xl bg-white/10 text-rosetaupe-300 flex items-center justify-center shrink-0 mt-0.5 border border-rosetaupe-300/20">
                                 <i data-lucide="clock" class="w-5 h-5"></i>
                             </div>
                             <div>
-                                <p class="font-semibold text-white">Horário de Funcionamento</p>
-                                <p class="text-linen-200/90 mt-0.5">Segunda a Sexta: 09:00 às 17:00</p>
+                                <p class="font-semibold text-white whitespace-nowrap">Horário de Funcionamento</p>
+                                <p class="text-linen-200/90 mt-0.5 whitespace-nowrap">Segunda a Sexta: 09:00 às 17:00</p>
                                 <p class="text-rosetaupe-300/80 text-xs">Sábado e Domingo: Fechado</p>
                             </div>
                         </div>
 
-                        <!-- Telefone / WhatsApp -->
-                        <div class="flex items-start gap-4">
+                        <!-- Instagram -->
+                        <div class="flex items-start gap-3.5">
                             <div class="w-10 h-10 rounded-xl bg-white/10 text-goldleaf-400 flex items-center justify-center shrink-0 mt-0.5 border border-goldleaf-400/20">
-                                <i data-lucide="phone" class="w-5 h-5"></i>
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
                             </div>
                             <div>
-                                <p class="font-semibold text-white">Telefone & WhatsApp</p>
-                                <a href="tel:+5511992587976" class="text-linen-200/90 hover:text-white mt-0.5 block">(11) 99258-7976</a>
+                                <p class="font-semibold text-white">Instagram</p>
+                                <a href="https://www.instagram.com/decorecomtassy/" target="_blank" rel="noopener noreferrer" class="text-linen-200/90 hover:text-white mt-0.5 block">@decorecomtassy</a>
                             </div>
                         </div>
                     </div>
 
                     <!-- Ações Rápidas -->
                     <div class="flex flex-col sm:flex-row gap-3 pt-2">
-                        <a href="https://maps.app.goo.gl/j3N5mLcNbDnmnAeP9" target="_blank" rel="noopener noreferrer"
+                        <a href="mailto:decorecomtassy@gmail.com"
                            class="flex-1 py-3.5 px-5 rounded-2xl gold-brush-bg hover:opacity-95 text-espresso-950 font-semibold text-sm text-center flex items-center justify-center gap-2 shadow-md transition-all">
-                            <i data-lucide="navigation" class="w-4 h-4"></i>
-                            <span>Abrir no Google Maps</span>
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                            <span>Enviar E-mail</span>
                         </a>
-                        <a href="https://wa.me/5511992587976?text=Ol%C3%A1%20Tassy!%20Gostaria%20de%20agendar%20uma%20visita%20ou%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/5511992587976?text=Ol%C3%A1%20Tassy!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer"
                            class="flex-1 py-3.5 px-5 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-rosetaupe-300/30 font-medium text-sm text-center flex items-center justify-center gap-2 transition-colors">
                             <i data-lucide="message-circle" class="w-4 h-4 text-goldleaf-400"></i>
                             <span>WhatsApp Direto</span>
                         </a>
                     </div>
-                </div>
-
-                <!-- Mapa Incorporado de Ibiúna -->
-                <div class="lg:col-span-6 min-h-[340px] lg:min-h-full bg-espresso-900 relative">
-                    <iframe 
-                        title="Mapa de localização Decore com Tassy em Ibiúna"
-                        src="https://www.google.com/maps?q=R.+Sidnei+Ant%C3%B4nio+de+Souza,+13+-+Ibi%C3%BAna,+SP,+18150-000&output=embed" 
-                        class="w-full h-full border-0 filter contrast-105" 
-                        allowfullscreen="" 
-                        loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
                 </div>
             </div>
         </div>
@@ -620,10 +616,14 @@
             </p>
             <div class="flex items-center gap-3">
                 <a href="https://www.instagram.com/decorecomtassy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="p-2.5 rounded-full bg-white text-espresso-700 hover:text-goldleaf-600 border border-linen-200 shadow-2xs transition-colors">
-                    <i data-lucide="instagram" class="w-4 h-4"></i>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
                 </a>
-                <a href="https://maps.app.goo.gl/j3N5mLcNbDnmnAeP9" target="_blank" rel="noopener noreferrer" aria-label="Google Maps" class="p-2.5 rounded-full bg-white text-espresso-700 hover:text-goldleaf-600 border border-linen-200 shadow-2xs transition-colors">
-                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                <a href="mailto:decorecomtassy@gmail.com" aria-label="E-mail" class="p-2.5 rounded-full bg-white text-espresso-700 hover:text-goldleaf-600 border border-linen-200 shadow-2xs transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
                 </a>
             </div>
         </div>
@@ -702,21 +702,21 @@
             });
         });
 
-        function copyAddress() {
-            const addressText = "R. Sidnei Antônio de Souza, 13 - Ibiúna, SP, 18150-000";
+        function copyEmail() {
+            const emailText = "decorecomtassy@gmail.com";
             const tempInput = document.createElement("textarea");
-            tempInput.value = addressText;
+            tempInput.value = emailText;
             document.body.appendChild(tempInput);
             tempInput.select();
             try {
                 document.execCommand("copy");
                 const feedback = document.getElementById("copy-feedback");
-                feedback.textContent = "Endereço copiado!";
+                feedback.textContent = "E-mail copiado!";
                 setTimeout(() => {
-                    feedback.textContent = "Copiar endereço";
+                    feedback.textContent = "Copiar e-mail";
                 }, 2500);
             } catch (err) {
-                console.error("Erro ao copiar endereço", err);
+                console.error("Erro ao copiar e-mail", err);
             }
             document.body.removeChild(tempInput);
         }
